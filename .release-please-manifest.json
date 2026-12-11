@@ -4,12 +4,12 @@
   "errors": "2.2.1",
   "keypair": "2.1.4",
   "kmsauth": "2.1.1",
-  "oidc": "5.3.3",
+  "oidc": "5.3.4",
   "osutil": "2.1.1",
   "pidlock": "2.2.1",
   "sets": "2.0.1",
   "slack": "2.0.1",
-  "snowflake": "3.0.8",
+  "snowflake": "3.0.9",
   "survey": "2.1.1",
   "ver": "2.0.1"
 }

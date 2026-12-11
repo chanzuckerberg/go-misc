@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.9](https://github.com/chanzuckerberg/go-misc/compare/snowflake/v3.0.8...snowflake/v3.0.9) (2026-12-11)
+
+
+### Misc
+
+* **deps:** bump github.com/klauspost/compress from 1.17.3 to 1.18.7 in /snowflake ([#1186](https://github.com/chanzuckerberg/go-misc/issues/1186)) ([4b64254](https://github.com/chanzuckerberg/go-misc/commit/4b642546c4958acbaf63bedb04ca230806ee692e))
+
 ## [3.0.8](https://github.com/chanzuckerberg/go-misc/compare/snowflake-v3.0.7...snowflake/v3.0.8) (2026-10-15)
 
 
