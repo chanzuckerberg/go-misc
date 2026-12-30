@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.10](https://github.com/chanzuckerberg/go-misc/compare/snowflake/v3.0.9...snowflake/v3.0.10) (2026-12-30)
+
+
+### Misc
+
+* **deps:** bump github.com/andybalholm/brotli from 1.0.6 to 1.2.7 in /snowflake ([#1190](https://github.com/chanzuckerberg/go-misc/issues/1190)) ([809176b](https://github.com/chanzuckerberg/go-misc/commit/809176badce2f5bf296b9096f05099ecd962c0ce))
+
 ## [3.0.9](https://github.com/chanzuckerberg/go-misc/compare/snowflake/v3.0.8...snowflake/v3.0.9) (2026-12-14)
 
 
