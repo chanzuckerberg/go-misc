@@ -1,8 +1,6 @@
 module github.com/chanzuckerberg/go-misc/survey
 
-go 1.21
-
-toolchain go1.21.1
+go 1.25.0
 
 require (
 	github.com/AlecAivazis/survey/v2 v2.3.7
@@ -19,5 +17,5 @@ require (
 	github.com/stretchr/testify v1.8.4 // indirect
 	golang.org/x/sys v0.28.0 // indirect
 	golang.org/x/term v0.27.0 // indirect
-	golang.org/x/text v0.21.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
